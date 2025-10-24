@@ -1,0 +1,44 @@
+/* src/App.css */
+body {
+  margin: 0;
+  font-family: "Orbitron", sans-serif;
+  background: radial-gradient(circle at top left, #020617 0%, #0a0f2b 80%);
+  color: #e2e8f0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.landing {
+  text-align: center;
+}
+
+.title {
+  font-size: 2.8rem;
+  color: #00d8ff;
+  text-shadow: 0 0 12px #00d8ff;
+  margin-bottom: 0.5rem;
+}
+
+.tagline {
+  font-size: 1.2rem;
+  color: #94a3b8;
+  margin-bottom: 2rem;
+}
+
+.watch-btn {
+  background: linear-gradient(90deg, #2563eb, #7e22ce);
+  color: #fff;
+  border: none;
+  border-radius: 40px;
+  padding: 0.8rem 1.8rem;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.3s;
+}
+
+.watch-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 0 15px #7e22ce;
+}
